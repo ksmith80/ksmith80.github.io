@@ -1,0 +1,81 @@
+.overline {
+    color: #0000FF;
+    font-family: boldonse, sans-serif;
+    font-weight: 800;
+}
+header {
+    text-align: center;
+    font-family: boldonse, sans-serif;
+    margin: 1em 0 1.5em 0;
+    font-weight: 250;
+    border-bottom: 3px solid #0ea555;
+}
+h1 {
+    line-height: 1.5;
+}
+img{
+    width: 100%;
+    padding-bottom: 1em;
+}
+.caption{
+    font-size: 0.3em;
+    font-style: italic;
+    text-align: Right;
+    margin-bottom: 1em;
+}
+.row {
+    align-items: center;
+}
+.background {
+    border: 4px solid #0000FF;
+}
+h3{font-family: boldonse, sans-serif;
+    font-weight: 800;
+    margin-top: 1em;
+    margin-bottom: 1.5em;
+}
+.credit{font-size: 0.4em;
+    font-style: italic;
+    font-weight: 750;
+    text-align: left; 
+}
+.football-photo{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 55%;  
+}
+.chart{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 92%;   
+}
+.box {
+    background-color: #9ea1a0;
+    padding: 4em;
+    margin-bottom: 2em;
+    border: 4px solid #0000FF;
+    font-style:italic;
+    font-weight: 950;   
+}
+.bg{font-size: 0.4em;
+    font-style: italic;
+    font-weight: 750;
+    text-align: left;
+}
+video {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 65%;
+}
+.smith{
+    border-bottom: 3px solid #0ea555;
+}
+.vid-caption{
+    font-size: 0.4em;
+    font-style: italic;
+    font-weight: 750;
+    text-align: right;
+}
